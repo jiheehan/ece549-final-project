@@ -1,3 +1,36 @@
+# Papers
+papers/
+
+# Dataset
+data/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+
+# Extracted features
+*.npy
+*.npz
+
+# Experiment outputs
+outputs/
+runs/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Environment
+.env
+venv/
+.venv/
 # Dataset
 data/
 
